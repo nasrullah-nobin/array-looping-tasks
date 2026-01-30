@@ -74,6 +74,11 @@
 // }
 // console.log(`'${result}'`);
 
+// task 03 er easy solution
+
+// var numbers = ["Tom", "Tim", "Tin", "Tik"];
+// console.log(`'${numbers.join('')} '`);
+
 // task 04
 // const statement = 'I am a hard working person';
 // const reverse = statement.split(' ').reverse().join(' ')
@@ -126,10 +131,12 @@
 
 // Task 7
 
-const numbers = [
-  [1, 2],
-  [3, 4],
-  [5, 6]
-]
-numbers[1][0]= 99;
-console.log(numbers);
+// const numbers = [
+//   [1, 2],
+//   [3, 4],
+//   [5, 6]
+// ]
+// numbers[1][0]= 99;
+// console.log(numbers);
+
+
